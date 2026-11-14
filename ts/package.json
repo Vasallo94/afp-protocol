@@ -27,12 +27,12 @@
     "directory": "ts"
   },
   "dependencies": {
-    "ajv": "^8.17.1",
+    "ajv": "^8.20.0",
     "packageurl-js": "^2.0.1"
   },
   "devDependencies": {
-    "@types/node": "^25.9.2",
-    "typescript": "^5.6.0",
-    "vitest": "^3.0.0"
+    "@types/node": "^26.6.6",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.0"
   }
 }
